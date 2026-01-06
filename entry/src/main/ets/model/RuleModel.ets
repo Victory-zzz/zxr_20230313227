@@ -160,7 +160,7 @@ export class RuleRules {
     let label: string = RuleRules.metricLabel(condition.metric);
     if (condition.metric === Metric.OCCUPIED) {
       let text: string = condition.value >= 1 ? '是' : '否';
-      return label + RuleRules.opLabel(condition.op) + text;
+      return label + ' ' + RuleRules.opLabel(condition.op) + ' ' + text;
     }
     return label + ' ' + RuleRules.opLabel(condition.op) + ' ' + RuleRules.formatNumber(condition.value) +
       RuleRules.metricUnit(condition.metric);

@@ -1,0 +1,119 @@
+﻿hvigor UP-TO-DATE :entry:default@PreBuild...  
+hvigor Finished :entry:default@CreateModuleInfo... after 1 ms 
+hvigor UP-TO-DATE :entry:default@CreateBuildProfile...  
+hvigor Finished :entry:default@PreCheckSyscap... after 1 ms 
+hvigor UP-TO-DATE :entry:default@GenerateUnitTestTemplate...  
+hvigor UP-TO-DATE :entry:default@GeneratePkgContextInfo...  
+hvigor UP-TO-DATE :entry:default@MergeProfile...  
+hvigor UP-TO-DATE :entry:default@ProcessRouterMap...  
+hvigor UP-TO-DATE :entry:default@ProcessShareConfig...  
+hvigor Finished :entry:default@ProcessStartupConfig... after 3 ms 
+hvigor UP-TO-DATE :entry:default@ProcessProfile...  
+hvigor UP-TO-DATE :entry:default@GenerateLoaderJson...  
+hvigor Finished :entry:default@UnitTestProcessProfile... after 3 ms 
+hvigor UP-TO-DATE :entry:default@ProcessResource...  
+hvigor Finished :entry:default@CompileResource... after 239 ms 
+hvigor Finished :entry:default@ReplaceUnitTestIndexFile... after 3 ms 
+hvigor Finished :entry:default@BuildUnitTestHook... after 1 ms 
+hvigorw.bat : hvigor WARN: WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/stor
+e/LogStore.ets:67:49
+所在位置 行:5 字符: 1
++ & 'D:\ruanjian\deveco\DevEco Studio\tools\hvigor\bin\hvigorw.bat' tes ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (hvigor W...Store.ets:67:49:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:68:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:69:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:94:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:108:13
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:129:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:136:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:137:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:173:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:181:27
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:181:40
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:190:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:190:24
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:191:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:191:32
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:192:21
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:192:34
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:194:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:194:29
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:195:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:195:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:196:23
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:196:34
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:197:20
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:197:31
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:198:22
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:198:33
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:199:44
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: C:/DevBuild/DormLinkLab/entry/src/main/ets/store/LogStore.ets:199:57
+ Function may throw exceptions. Special handling is required.
+
+
+hvigor Finished :entry:default@UnitTestArkTS... after 3 s 659 ms 
+hvigor Windows_NT
+[2026-12-09T12:36:15.049] [INFO] default - Finished write html report
+hvigor Finished :entry:default@GenerateUnitTestResult... after 772 ms 
+hvigor Finished :entry:test... after 1 ms 
+hvigor BUILD SUCCESSFUL in 8 s 759 ms 
+[2026-12-09T12:36:15.097] [INFO] default - Finished file written successfully

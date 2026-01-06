@@ -2,15 +2,15 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "module description"
+      "value": "联动实验室主模块"
     },
     {
       "name": "EntryAbility_desc",
-      "value": "description"
+      "value": "联动实验室主界面"
     },
     {
       "name": "EntryAbility_label",
-      "value": "label"
+      "value": "联动实验室"
     }
   ]
 }

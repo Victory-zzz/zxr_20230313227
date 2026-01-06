@@ -1,21 +1,32 @@
-// 弹窗工具类：封装系统弹窗API
-import promptAction from '@ohos.promptAction';
+/**
+ * 通用工具：Toast 提示与时间格式化。
+ */
+import { promptAction } from '@kit.ArkUI';
 
 export class CommonUtils {
-  // 显示短提示弹窗（Toast）
-  static showToast(message: string): void {
-    promptAction.showToast({
-      message: message,
-      duration: 2000 // 弹窗显示2秒
-    });
+  static toast(message: string): void {
+    try {
+      promptAction.showToast({ message: message, duration: 2000 });
+    } catch (err) {
+      // 提示失败不应影响主流程
+    }
   }
 
-  // 显示对话框（带标题+确定按钮）
-  static showDialog(message: string): void {
-    promptAction.showDialog({
-      title: "操作结果",
-      message: message,
-      buttons: [{ text: "确定", color: "#007DFF" }]
-    });
+  static pad2(value: number): string {
+    return value < 10 ? '0' + value.toString() : value.toString();
+  }
+
+  /** 时间戳 → MM-dd HH:mm，用于日志列表 */
+  static formatTime(timestamp: number): string {
+    let date: Date = new Date(timestamp);
+    return CommonUtils.pad2(date.getMonth() + 1) + '-' + CommonUtils.pad2(date.getDate()) + ' ' +
+      CommonUtils.pad2(date.getHours()) + ':' + CommonUtils.pad2(date.getMinutes());
+  }
+
+  static formatFullTime(timestamp: number): string {
+    let date: Date = new Date(timestamp);
+    return date.getFullYear().toString() + '-' + CommonUtils.pad2(date.getMonth() + 1) + '-' +
+      CommonUtils.pad2(date.getDate()) + ' ' + CommonUtils.pad2(date.getHours()) + ':' +
+      CommonUtils.pad2(date.getMinutes()) + ':' + CommonUtils.pad2(date.getSeconds());
   }
 }
